@@ -10,10 +10,9 @@ Note: There are dozens of usefull new lua utility functions build out of these f
 | ------------- | ------------- | ------------- | ------------- |
 |ExecuteAction(...)|   |   |  Use any original map script action. |
 |EvaluateCondition(...)| bool  |   |  Use any original map script condition. |
-|StartScriptTimerFast()|  - |   |   |
-|StopScriptTimerFast()| -  |   |   |
-|print(text)| -  |   |   |
-|log(text)| -  |   |   |
+|SetScriptTimer(time,function,loops)|  - |   |   |
+|print(text)| -  |   | Print to ingame console  |
+|log(text)| -  |   | Log to meta.log file  |
 |ObjectGetPosition(object)| x,y,z coord numbers |   |   |
 |ObjectGetDistance(object)| distance number |   |   |
 |ObjectGetRotation(object)| angle number |   |   |
