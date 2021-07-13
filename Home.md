@@ -22,6 +22,18 @@ In Meta\Scripts\SDK you can find usefull files to create and debug new SMT gamem
 
 Yes this is a major design decision to have universal scripts that work on any map either official or custom and in most cases even among different sage era games. This way we don't have interesting new gamemodes and logics locked in into a single custom map.
 
+## Is it possible to make map depenedent smt scripts and ship them with the map ?
+
+Yes this (local single scripts) is a supported scenario. You just need to place the script file into the map folder. SMT will load this file when starting this specific map.
+
+## Can I use all the new script actions and conditions that SMT introduces for it's script system also use in world builder and add them to the map file for generals zero hour ?
+
+No this would require to change/extend large parts of the script action facilities the game uses and it would require to also change world builders internal logic and it's GUI. The SMT scripting system is designed to be far superior to the regular map scripting system. It allows to use every map script and condition plus a lot more so ultimately it is either a replacement or a extension to your regular map scripting. If you go the extension way you can also use a communication bridge between your map scripts and smt lua scripts but smt scripting is much more flexible allowing huge mass scripting for generals zero hour for the first time ever.
+
+## But if I use smt scripts to extend my maps, people using these maps will always depend on SMT ?
+
+Yes but that would also be the case if we implement new scripting functionalities natively into world builder and the game binary. So either way the user would need a new dependency. The advantage with SMT is that it can exist non invasesively next to your game installation without altering anything on your game files. You can always choose to play vanilla using the regular game binary instead of SageMetaTool.exe. 
+
 ## What languages are useable for the SMT gamemodes/configs/mods ?
 Lua 4.0.1 is used for compatibility reasons with vanilla sage lua engine.
 For ini based sage games you can also use mapini code within these scripts even in companion with lua code (hybrid script).
@@ -40,4 +52,6 @@ For ini based sage era games we also use dynamic single value scale up/down logi
 
 SMT disables all advantagous features when in multiplayer.
 
-  
+## How does SMT ensure compatibility among different version ? Can I use legacy game versions ?
+
+SMT uses advanced signature scan methods to find the game values and functions it depends on. That way the chances are very high it also works on old legacy versions or different binaries as well as steam/origin/retail versions.
