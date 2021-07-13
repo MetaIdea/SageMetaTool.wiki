@@ -8,8 +8,8 @@ Note: There are dozens of usefull new lua utility functions build out of these f
 
 | Function  | Return Values | Example | Comment |
 | ------------- | ------------- | ------------- | ------------- |
-|ExecuteAction(...)|   |   |   |
-|EvaluateCondition(...)| bool  |   |   |
+|ExecuteAction(...)|   |   |  Use any original map script action. |
+|EvaluateCondition(...)| bool  |   |  Use any original map script condition. |
 |StartScriptTimerFast()|  - |   |   |
 |StopScriptTimerFast()| -  |   |   |
 |print(text)| -  |   |   |
