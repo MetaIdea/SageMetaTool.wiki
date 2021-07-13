@@ -33,3 +33,35 @@ for i=1,getn(ObjectList),1 do
 	ExecuteAction("UNIT_SPAWN_NAMED_LOCATION_ORIENTATION", GetUnitName(), ObjectList[i][2], NeutralTeam, {x+DuplicateOffset,y+DuplicateOffset,GetGroundHeight(x+DuplicateOffset,y+DuplicateOffset)}, ObjectGetRotation(ObjectList[i][1]))
 end
 ```
+
+## Memory read examples
+```
+function GetObjectBuildCost(object)
+	return MemRead(format("%X",tonumber(ObjectGetPointer(object),16)+4) .. "+3CC+0","int")
+end
+
+function MemReadGetObjectType(object)
+	return MemRead(format("%X",tonumber(ObjectGetPointer(object),16)+4) .. "+10+4+0","text")
+end
+
+function MemReadGetObjectHealth(object)
+	return MemRead(format("%X",tonumber(ObjectGetPointer(object),16)+372) .. "+8+0","float")
+end
+
+function GetObjectBuildCost(object)
+	return MemRead(format("%X",tonumber(ObjectGetPointer(object),16)+256) .. "+1C+0","int")
+end
+```
+
+## One of the many utility functions from EssentialScripts.lua
+```
+function GetPlayer(object)
+	local UnitName = GetObjectStringRef(object)
+	for i=1,getn(Players),1 do
+		if EvaluateCondition("NAMED_OWNED_BY_PLAYER", UnitName, Players[i]) then
+			return Players[i]
+		end
+	end
+	return "no player"
+end
+```
