@@ -18,6 +18,12 @@ Currently SMT uses the following path C:\Users\YourUsername\Documents\Meta
 Gamemodes as well as configs and mods can be found in Meta\Scripts.
 In Meta\Scripts\SDK you can find usefull files to create and debug new SMT gamemodes/configs/mods.
 
+All these folders get created on first start with SMT.
+
+## Can I create and use my own scripts ?
+
+Yes absolutely ! Just place them into the Meta\Scripts folder as well and SMT will detect and display them in the SMT skirmish setup extra menu list.
+
 ## Do the gamemode script and configs work on any map ?
 
 Yes this is a major design decision to have universal scripts that work on any map either official or custom and in most cases even among different sage era games. This way we don't have interesting new gamemodes and logics locked in into a single custom map anymore.
@@ -59,3 +65,7 @@ SMT disables all advantagous features when in multiplayer.
 ## How does SMT ensure compatibility among different version ? Can I use legacy game versions ?
 
 SMT uses advanced signature scan methods to find the game values and functions it depends on. That way the chances are very high it also works on old legacy versions or different binaries as well as steam/origin/retail versions.
+
+## Is meta mod known from C&C TW/KW and BFMEII ROTWK part of SMT ?
+
+The entire lua framework (over 10.000 lines of code) used by Meta Mod is part of SMT as well. Accessing the meta control menu is possible via the dev checkmark in the new ingame menu. It has not been tested intensiely and is just provided as a little extra because it provides some unique features like a game sound track and video player and some other hundreds of options. All these would ideally become part of the new gui menu one by one in the future.
