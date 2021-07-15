@@ -6,12 +6,16 @@ Welcome to the SageMetaTool wiki!
 
 You have 3 options with the new smt launcher:
 1. Open SageMetaTool.exe from anywhere to open the launcher gui that displays all sage games supported and found in the windows registry. Choosing a button will start and hook the game automatically.
-2. Place SageMetaTool.exe into the game folder and start it. It auto detects the game and starts it directly without showing the launche gui.
-3. Start SageMetaTool with a command line parameter specifiyng the game's exe path. Optional parameters can be added.
+2. Start SageMetaTool with a command line parameter specifiyng the game's exe path. Optional parameters can be added.
+3. Place SageMetaTool.exe into the game folder and start it. It auto detects the game and starts it directly without showing the launche gui. (currently not working for all games)
 
 ## Does the Launcher support start parameters ?
 
 Yes each of the 3 start variants support command ine parameter pass on. SMT deals as a relay to feed the gamne with the respective options.
+
+## Does SMT work with mods ?
+
+Yes mods are generally supported. If you use ROTWK mods like Age of the Ring make a shortcut of SageMetaTool.exe and add something like this to the end of the path: ...\SageMetaTool.exe "Path to lotrbfme2ep1.exe with quotation marks" -mod "Path to ...\AOTR7.0\aotr with quotation marks"
 
 ## Where does SMT store the gamemode scripts ?
 Currently SMT uses the following path C:\Users\YourUsername\Documents\Meta
