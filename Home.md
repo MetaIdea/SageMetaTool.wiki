@@ -1,4 +1,4 @@
-Welcome to the SageMetaTool wiki!
+Welcome to the SageMetaTool (SMT) wiki!
 
 # **FAQ:**
 
@@ -9,6 +9,20 @@ You have 3 options with the new smt launcher:
 2. Start SageMetaTool with a command line parameter specifiyng the game's exe path. Optional parameters can be added.
 3. Place SageMetaTool.exe into the game folder and start it. It auto detects the game and starts it directly without showing the launche gui. (currently not working for all games)
 
+## What game versions does it support currently ?
+
+The list is continuously expanding but so far all C&C steam versions are supported, C&C zero hour retail 1.04 nocd, and BFME2 and Expansion nocd versions (which most people use). Also BFME1 nocd and CNC4 all version are supported for most parts (still WIP).
+The old securom protected retail versions (CD/DVD) won't ever get support.
+
+## I use a specific game version not supported, can I still use the tool ?
+
+Yes, a recommended game binary pack is available for patreons too. You just need to add these to your game folder which ensures compatibility with SMT in case of currently unsupported game versions.
+
+## What are the useable hotkeys ?
+
+INSERT key - activates met control ingame menu
+DELETE key - activates first person mode when a unit is selected or free camera mode 
+
 ## Does the Launcher support start parameters ?
 
 Yes each of the 3 start variants support command ine parameter pass on. SMT deals as a relay to feed the gamne with the respective options.
@@ -18,6 +32,7 @@ Yes each of the 3 start variants support command ine parameter pass on. SMT deal
 Yes mods are generally supported. If you use ROTWK mods like Age of the Ring make a shortcut of SageMetaTool.exe and add something like this to the end of the path: ...\SageMetaTool.exe "Path to lotrbfme2ep1.exe with quotation marks" -mod "Path to ...\AOTR7.0\aotr with quotation marks"
 
 ## Where does SMT store the gamemode scripts ?
+
 Currently SMT uses the following path C:\Users\YourUsername\Documents\Meta
 Gamemodes as well as configs and mods can be found in Meta\Scripts.
 In Meta\Scripts\SDK you can find usefull files to create and debug new SMT gamemodes/configs/mods.
@@ -73,3 +88,23 @@ SMT uses advanced signature scan methods to find the game values and functions i
 ## Is meta mod known from C&C TW/KW and BFMEII ROTWK part of SMT ?
 
 The entire lua framework (over 10.000 lines of code) used by Meta Mod is part of SMT as well. Accessing the meta control menu is possible via the dev checkmark in the new ingame menu. It has not been tested intensiely and is just provided as a little extra because it provides some unique features like a game sound track and video player and some other hundreds of options. All these would ideally become part of the new gui menu one by one in the future.
+
+## Why is SMT currently only available for patreons and will it ever become free and public for everyone ?
+
+First off SMT is still in early development. It is a one person project and I have invested hundreds of hours of my lifetime into this project and sacrificied my freetime. It is probably the largest scaled sage engine project ever attempted with the intend to support all 10 sage C&C and BFME games. So initially I want to share this project only with people that value my work and time. As a sideeffect these people that value it are often the ones that give most feedback and really care about it which leads to more efficient development. The end goal is a steam release with regular updates and a free release with unregular updates. If it ever releases on steam all patreons will receive a free steam key as well.
+
+## Is a steam release or any release of this tool a copyright problem for electronic arts ?
+
+No there is definitely no copyright infringement because SageMetaTool doesn't use any assets or code from EA. It is the same principle like a accessory for a car. E.g. a smartphone holder that fits perfectly into your individual car and matches the form of the interior position where it attaches. No car manufacturer could complain just because it fits perfectly into the car interior and extends the cars functionality in a non invasive way. SageMetaTool is very similiar and enhances sage engine games because it fits perfectly onto the games code extending it and nothing more.
+
+## What further features are planned for SMT ?
+
+Anything I state in this paragraph is volatile and could change at any point in time but beside general development and improvement SMT could become the following features:
+* Extended AI control ingame menu. 
+* All the hundreds of menu options the old MetaMod provided, like a music control menu, video selector (basically a sandbox menu to access all the game contents)
+* Base/Building placement template system to save and auto rebuild your perfect base designs.
+* Procedural dynamic mission system.
+* Higher player limit (e.g 16 players on one map)
+* Diplomacy menu and system including tribute and ressource sharing mode
+* Dynamic and prodedurally generated maps, very large maps 10 times larger than regular max size, long lasting conquer games on these large maps you can play for months with one savegame, build support bases, expand etc.
+* Random maps.
