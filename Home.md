@@ -20,7 +20,7 @@ Yes, a recommended game binary pack is available for patreons too. You just need
 
 ## What are the useable hotkeys ?
 
-INSERT key - activates met control ingame menu
+INSERT key - activates meta control ingame menu
 DELETE key - activates first person mode when a unit is selected or free camera mode 
 
 ## Does the Launcher support start parameters ?
