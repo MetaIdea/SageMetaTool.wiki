@@ -9,6 +9,16 @@ You have 3 options with the new smt launcher:
 2. Start SageMetaTool with a command line parameter specifiyng the game's exe path. Optional parameters can be added.
 3. Place SageMetaTool.exe into the game folder and start it. It auto detects the game and starts it directly without showing the launche gui. (currently not working for all games)
 
+Start with mods:
+Example Tiberium Wars: Make a shortcut of SageMetaTool.exe and add the folllowing to it as start parameter
+-modConfig "C:\Users\YourUsername\Documents\Command & Conquer 3 Tiberium Wars\Mods\TiberiumEssence\TiberiumEssence_1.6.skudef"
+Example BFME2:
+-mod "C:\Program Files (x86)\EA Games\AOTR7.0\aotr"
+
+Then start the SageMetaTool shortcut and select the game.
+
+(in some cases mods are available in the mod tab without any need for start parameters)
+
 ## What game versions does it support currently ?
 
 The list is continuously expanding but so far all C&C steam versions are supported, C&C zero hour retail 1.04 nocd, and BFME2 and Expansion nocd versions (which most people use). Also BFME1 nocd and CNC4 all version are supported for most parts (still WIP).
