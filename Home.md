@@ -30,6 +30,10 @@ your nvidia etc. options. This is important for proper game speed experience.
 - If it's still just not working use the recommended binary pack that comes with the SMT download.
 - Otherwise contact me here: https://discord.gg/3vEazayfaV
 
+## How can I get access:
+
+The tool will be released for free for everyone when in a good reliable state including full source code. Parts of the source code (lua scripts) have already been released here. If you want to support the development you can become a patreon or donate. This gives you access to the development insider discord and the possibility to test the tool before public releases.
+
 ## What game versions does it support currently ?
 
 The list is continuously expanding but so far all C&C steam versions are supported, C&C zero hour retail 1.04 nocd, and BFME2 and Expansion nocd versions (which most people use). Also BFME1 nocd and CNC4 all version are supported for most parts (still WIP).
