@@ -21,6 +21,15 @@ Then start the SageMetaTool shortcut and select the game.
 
 (in some cases mods are available in the mod tab without any need for start parameters)
 
+## Troubleshooting:
+
+- Disable all ingame overlay like steam overlay, msi overlay etc.
+- Disable Anti Virus (in some cases might stop the hooking mechanism unfortunately)
+- In some cases the game runs fps uncapped with 120+ fps. In this cases limit the game to 60 fps in 
+your nvidia etc. options. This is important for proper game speed experience.
+- If it's still just not working use the recommended binary pack that comes with the SMT download.
+- Otherwise contact me here: https://discord.gg/3vEazayfaV
+
 ## What game versions does it support currently ?
 
 The list is continuously expanding but so far all C&C steam versions are supported, C&C zero hour retail 1.04 nocd, and BFME2 and Expansion nocd versions (which most people use). Also BFME1 nocd and CNC4 all version are supported for most parts (still WIP).
