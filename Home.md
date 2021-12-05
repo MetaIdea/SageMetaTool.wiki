@@ -37,7 +37,7 @@ The old securom protected retail versions (CD/DVD) won't ever get support.
 
 ## I use a specific game version not supported, can I still use the tool ?
 
-Yes, a recommended game binary pack is available for patreons too. You just need to add these to your game folder which ensures compatibility with SMT in case of currently unsupported game versions.
+Yes, a recommended game binary pack is available too. You just need to add these to your game folder which ensures compatibility with SMT in case of currently unsupported game versions.
 
 ## What are the useable hotkeys ?
 
