@@ -114,13 +114,13 @@ The entire lua framework (over 10.000 lines of code) used by Meta Mod is part of
 
 First off SMT is still in early development. It is a one person project and I have invested hundreds of hours of my lifetime into this project and sacrificied my freetime. It is probably the largest scaled sage engine project ever attempted with the intend to support all 10 sage C&C and BFME games. So initially I want to share this project only with people that value my work and time. As a sideeffect these people that value it are often the ones that give most feedback and really care about it which leads to more efficient development. The end goal is a steam release with regular updates and a free release with unregular updates. If it ever releases on steam all patreons will receive a free steam key as well.
 
-## Is a steam release or any release of this tool a copyright problem for electronic arts ?
+## Does the tool comply with the EA policies and guidelines for modding or is there a copyright problem for electronic arts ?
 
 No there is definitely no copyright infringement because SageMetaTool doesn't use any assets or code from EA. It is the same principle like a accessory for a car. E.g. a smartphone holder that fits perfectly into your individual car and matches the form of the interior position where it attaches. No car manufacturer could complain just because it fits perfectly into the car interior and extends the cars functionality in a non invasive way. SageMetaTool is very similiar and enhances sage engine games because it fits perfectly onto the games code extending it and nothing more.
 
 Also the tool is free to use for everyone and the source code will also be released at some point on github as well (and parially is already). Support via donations/patreon is completely optional.
 
-The tool also fullfills the policies and modding guidelines from EA as stated [here](https://www.ea.com/games/command-and-conquer/command-and-conquer-remastered/modding-faq).
+The tool also complies with the policies and modding guidelines from EA as stated [here](https://www.ea.com/games/command-and-conquer/command-and-conquer-remastered/modding-faq).
 
 ## What further features are planned for SMT ?
 
