@@ -124,7 +124,7 @@ No there is definitely no copyright infringement because SageMetaTool doesn't us
 
 Also the tool is free to use for everyone and the source code will also be released at some point on github as well (and parially is already). Support via donations/patreon is completely optional.
 
-The tool also complies with the policies and modding guidelines from EA as stated [here](https://www.ea.com/games/command-and-conquer/command-and-conquer-remastered/modding-faq).
+The tool also complies with the policies and modding guidelines from EA as stated [here](https://www.ea.com/games/command-and-conquer/command-and-conquer-remastered/modding-faq) which is also confirmed by EA's CNC community council member CCHyper.
 
 ## What further features are planned for SMT ?
 
