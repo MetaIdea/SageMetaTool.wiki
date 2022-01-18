@@ -23,6 +23,7 @@ Then start the SageMetaTool shortcut and select the game.
 
 ## Troubleshooting:
 
+- Run SageMetaTool as administrator
 - Disable all ingame overlay like steam overlay, msi overlay etc.
 - Disable Anti Virus (in some cases might stop the hooking mechanism unfortunately)
 - In some cases the game runs fps uncapped with 120+ fps. In this cases limit the game to 60 fps in 
