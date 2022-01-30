@@ -2,6 +2,10 @@ Welcome to the SageMetaTool (SMT) wiki!
 
 # **FAQ:**
 
+## How can I get access:
+
+The tool will be released for free for everyone when in a good reliable state including full source code. Parts of the source code (lua scripts) have already been released here. If you want to support the development you can become a patreon or donate. You can also get [direct access via Ko-fi](https://ko-fi.com/s/82650706c6) within few seconds. NOTE: This tool is a early alpha WIP project. I cannot give any guarantee it may work on your system or game version currently !
+
 ## Usage and Installation:
 
 You have 3 options with the new smt launcher:
@@ -30,10 +34,6 @@ Then start the SageMetaTool shortcut and select the game.
 your nvidia etc. options. This is important for proper game speed experience.
 - If it's still just not working use the recommended binary pack that comes with the SMT download.
 - Otherwise contact me here: https://discord.gg/3vEazayfaV
-
-## How can I get access:
-
-The tool will be released for free for everyone when in a good reliable state including full source code. Parts of the source code (lua scripts) have already been released here. If you want to support the development you can become a patreon or donate. This gives you access to the development insider discord and the possibility to test the tool before public releases.
 
 ## What game versions does it support currently ?
 
