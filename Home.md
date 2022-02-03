@@ -4,7 +4,7 @@ Welcome to the SageMetaTool (SMT) wiki!
 
 ## How can I get access:
 
-The tool will be released for free for everyone when in a good reliable state including full source code. Parts of the source code (lua scripts) have already been released here. If you want to support the development you can become a patreon or donate. You can also get [direct access via Ko-fi](https://ko-fi.com/s/82650706c6) within few seconds. NOTE: This tool is a early alpha WIP project. I cannot give any guarantee it may work on your system or game version currently !
+The tool will be released for free for everyone when in a good reliable state including full source code. Parts of the source code (lua scripts) have already been released here. If you want to support the development you can become a patreon or donate. You can also get [direct download access here](https://www.patreon.com/posts/sage-meta-tool-62038689). NOTE: This tool is a early alpha WIP project. I cannot give any guarantee it may work on your system or game version currently !
 
 ## Usage and Installation:
 
