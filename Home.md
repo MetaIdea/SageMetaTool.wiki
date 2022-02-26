@@ -62,7 +62,8 @@ Yes each of the 3 start variants support command ine parameter pass on. SMT deal
 
 ## Does SMT work with mods ?
 
-Yes mods are generally supported. If you use ROTWK mods like Age of the Ring make a shortcut of SageMetaTool.exe and add something like this to the end of the path: ...\SageMetaTool.exe "Path to lotrbfme2ep1.exe with quotation marks" -mod "Path to ...\AOTR7.0\aotr with quotation marks"
+Mostly yes (no guarantee) mods are partially supported. If you use ROTWK mods like Age of the Ring make a shortcut of SageMetaTool.exe and add something like this to the end of the path: ...\SageMetaTool.exe "Path to lotrbfme2ep1.exe with quotation marks" -mod "Path to ...\AOTR7.0\aotr with quotation marks"
+Getting mods like generals evolution working can be tricky but someone did it. For more infos on that use the meta idea insider discord.
 
 ## Where does SMT store the gamemode scripts ?
 
