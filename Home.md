@@ -33,7 +33,14 @@ Then start the SageMetaTool shortcut and select the game.
 - In some cases the game runs fps uncapped with 120+ fps. In this cases limit the game to 60 fps in 
 your nvidia etc. options. This is important for proper game speed experience.
 - If it's still just not working use the recommended binary pack that comes with the SMT download.
+- Start your game as skirmish game, don't use network or online which is not yet supported
 - Otherwise contact me here: https://discord.gg/3vEazayfaV
+
+If SMT initializes correctly you should always see these two buttons in the top right corner when ingame:
+
+![3](https://user-images.githubusercontent.com/26028969/155844089-9b971ee8-a773-4c02-9c00-9ac8042db49c.jpg)
+
+Also 60 fps and unlimited zoom should always be active automatically.
 
 ## What game versions does it support currently ?
 
