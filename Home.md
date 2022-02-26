@@ -4,7 +4,7 @@ Welcome to the SageMetaTool (SMT) wiki!
 
 ## How can I get access:
 
-The tool will be released for free for everyone when in a good reliable state including full source code. Parts of the source code (lua scripts) have already been released here. If you want to support the development you can become a patreon or donate. You can also get [direct download access here](https://www.patreon.com/posts/sage-meta-tool-62038689). NOTE: This tool is a early alpha WIP project. I cannot give any guarantee it may work on your system or game version currently !
+The tool will be released for free for everyone when in a good reliable state including full source code. Parts of the source code (lua scripts) have already been released here. If you want to support the development you can become a patreon or donate. You can also get [direct download access here](https://www.patreon.com/posts/sage-meta-tool-0-63086858). NOTE: This tool is a early alpha WIP project. I cannot give any guarantee it may work on your system or game version currently !
 
 ## Usage and Installation:
 
@@ -33,7 +33,7 @@ Then start the SageMetaTool shortcut and select the game.
 - In some cases the game runs fps uncapped with 120+ fps. In this cases limit the game to 60 fps in 
 your nvidia etc. options. This is important for proper game speed experience.
 - If it's still just not working use the recommended binary pack that comes with the SMT download.
-- Start your game as skirmish game, don't use network or online which is not yet supported
+- Start the game with SageMetaTool several times. Sometimes windows caching interferes here trying multple times might fix it. Try at least 5 times.
 - Otherwise contact me here: https://discord.gg/3vEazayfaV
 
 If SMT initializes correctly you should always see these two buttons in the top right corner when ingame:
