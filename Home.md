@@ -34,6 +34,7 @@ Then start the SageMetaTool shortcut and select the game.
 your nvidia etc. options. This is important for proper game speed experience.
 - If it's still just not working use the recommended binary pack that comes with the SMT download.
 - Start the game with SageMetaTool several times. Sometimes windows caching interferes here trying multple times might fix it. Try at least 5 times.
+- If you use CNC Online - disable CNC Online Hook
 - Otherwise contact me here: https://discord.gg/3vEazayfaV
 
 If SMT initializes correctly you should always see these two buttons in the top right corner when ingame:
