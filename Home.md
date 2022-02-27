@@ -123,9 +123,10 @@ SMT uses advanced signature scan methods to find the game values and functions i
 
 The entire lua framework (over 10.000 lines of code) used by Meta Mod is part of SMT as well. Accessing the meta control menu is possible via the dev checkmark in the new ingame menu. It has not been tested intensiely and is just provided as a little extra because it provides some unique features like a game sound track and video player and some other hundreds of options. All these would ideally become part of the new gui menu one by one in the future.
 
-## Why is SMT currently only available for patreons and will it ever become free and public for everyone ?
+## When will a stable Version 1.0 release for the public ?
 
-First off SMT is still in early development. It is a one person project and I have invested hundreds of hours of my lifetime into this project and sacrificied my freetime. It is probably the largest scaled sage engine project ever attempted with the intend to support all 10 sage C&C and BFME games. So initially I want to share this project only with people that value my work and time. As a sideeffect these people that value it are often the ones that give most feedback and really care about it which leads to more efficient development. The end goal is a steam release with regular updates and a free release with unregular updates. If it ever releases on steam all patreons will receive a free steam key as well.
+First off SMT is still in early development. It is a one person project and I have invested hundreds of hours of my lifetime into this project and sacrificied my freetime. It is probably the largest scaled sage engine project ever attempted with the intend to support all 10 sage C&C and BFME games. 
+It's really hard to give a timeframe but I'm giving my best to reach 1.0.
 
 ## Does the tool comply with the EA policies and guidelines for modding or is there a copyright problem for electronic arts ?
 
