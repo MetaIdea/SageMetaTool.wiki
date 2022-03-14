@@ -35,6 +35,7 @@ your nvidia etc. options. This is important for proper game speed experience.
 - If it's still just not working use the recommended binary pack that comes with the SMT download.
 - Start the game with SageMetaTool several times. Sometimes windows caching interferes here trying multple times might fix it. Try at least 5 times.
 - If you use CNC Online - disable CNC Online Hook
+- In case of cnczh put [this file](https://github.com/crosire/d3d8to9/releases/download/v1.11.0/d3d8.dll) into your zero hour game folder. It should be created automatically ut on some systems it fails to create it.
 - Otherwise contact me here: https://discord.gg/3vEazayfaV
 
 If SMT initializes correctly you should always see these two buttons in the top right corner when ingame:
