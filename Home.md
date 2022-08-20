@@ -24,12 +24,12 @@ Then start the SageMetaTool shortcut and select the game.
 ## Troubleshooting:
 
 - Run SageMetaTool as administrator
-- If you use the Origin game versions (offically unsupported) install [bibbers ultimate launcher](https://bibber.eu/downloads/cnc-ultimate-collection-launchers/)
+- If you use the Origin game versions (offically unsupported) install [bibbers ultimate launcher](https://bibber.eu/downloads/cnc-ultimate-collection-launchers/), if it still doesn't work apply the recommended binary on top of that (links in the download pack)
 , alternatively (untested) install [medstars fixed launcher](https://github.com/Medstar117/CNC-Ultimate-Collection-Fixed-Launchers/releases/download/v1.01/Fixed_TUC_Launchers_v1.01.zip)
 - Disable all ingame overlay like steam overlay, msi overlay etc.
 - Disable Anti Virus (in some cases might stop the hooking mechanism unfortunately)
 - In some cases the game runs fps uncapped with 120+ fps. In this cases limit the game to 60 fps in 
-your nvidia etc. options. This is important for proper game speed experience.
+your nvidia etc. options. This is important for proper game speed experience. Someone with this issue also had to set his refresh rate from 144hz to 60hz
 - If it's still just not working use the recommended binary pack linked in the SMT download pack.
 - Start the game with SageMetaTool several times. Sometimes windows caching interferes here trying multple times might fix it. Try at least 5 times.
 - If you use CNC Online - disable CNC Online Hook
