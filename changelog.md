@@ -1,3 +1,10 @@
+## Sage Meta Tool - Version 0.54 - 10. November 2022
+
+- Fixed the TW/KW ground texture bug 
+- More reliable menu enable mechanism
+- Added menu option to toggle weather fog
+
+
 ## Sage Meta Tool - Version 0.5 - 04. November 2022
 
 - TW/KW: Fix for the gamespeed slow down bug in TW/KW
