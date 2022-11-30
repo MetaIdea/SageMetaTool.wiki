@@ -62,6 +62,8 @@ Yes each of the 3 start variants support command ine parameter pass on. SMT deal
 
 ## Does SMT work with mods ?
 
+_Edit December 2022_: SMT now has a integrated mod launcher which detects all your Tiberium Wars, Kane's Wrath, Red Alert 3 and Red Alert 3 Uprising plus Age of the Ring mods.
+
 Mostly yes (no guarantee) mods are partially supported. If you use ROTWK mods like Age of the Ring make a shortcut of SageMetaTool.exe and add something like this to the end of the path: ...\SageMetaTool.exe "Path to lotrbfme2ep1.exe with quotation marks" -mod "Path to ...\AOTR7.0\aotr with quotation marks"
 Getting mods like generals evolution working can be tricky but someone did it. For more infos on that use the meta idea insider discord.
 
@@ -113,7 +115,7 @@ For ini based sage era games we also use dynamic single value scale up/down logi
 
 ## How do you prevent multiplayer abuse ? 
 
-SMT disables all advantagous features when in multiplayer.
+SMT disables all advantagous features when in multiplayer. There is a special "X" button in the game setup menu which disables all SMT features except 60 fps and zoom. 
 
 ## How does SMT ensure compatibility among different version ? Can I use legacy game versions ?
 
@@ -135,6 +137,8 @@ No there is definitely no copyright infringement because SageMetaTool doesn't us
 Also the tool is free to use for everyone and the source code will also be released at some point on github as well (and parially is already). Support via donations/patreon is completely optional.
 
 The tool also complies with the policies and modding guidelines from EA as stated [here](https://www.ea.com/games/command-and-conquer/command-and-conquer-remastered/modding-faq) which is also confirmed by EA's CNC community council member CCHyper.
+
+All code (scripts) remotely related to EA's sage engine is publicly and freely available on this github repository. The rest of SageMetaTool except third party libraries is 100% based on my own work and can be considered as a general DirectX9/ImGui framework with a custom memory edit lib which could work for any DX9 game.
 
 ## What further features are planned for SMT ?
 
