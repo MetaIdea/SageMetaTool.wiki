@@ -1,11 +1,15 @@
-## Sage Meta Tool - Version 0.54 - 10. November 2022
+## Version 0.55 - 30. November 2022
+
+- Added mod launcher capability for Kane's wrath mods
+- Fixed Tiberium Wars Mod Launcher not detecting all mods
+
+## Version 0.54 - 10. November 2022
 
 - Fixed the TW/KW ground texture bug 
 - More reliable menu enable mechanism
 - Added menu option to toggle weather fog
 
-
-## Sage Meta Tool - Version 0.5 - 04. November 2022
+## Version 0.5 - 04. November 2022
 
 - TW/KW: Fix for the gamespeed slow down bug in TW/KW
 - TW/KW: No more need to limit the fps to 60 externally (happened in rare cases)
