@@ -3,3 +3,5 @@ If you believe in my vision to enhance and "remaster" our beloved games for the 
 # [Patreon Select Support Level](https://www.patreon.com/join/7016566)
 
 # [Patreon Quick Donate](https://www.patreon.com/checkout/metaidea/7358944)
+
+# [Donate Custom Ammount](https://www.patreon.com/join/metaidea/checkout?rid=0&cadence=1&custom=1)
