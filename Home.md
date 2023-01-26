@@ -35,6 +35,7 @@ your nvidia etc. options. This is important for proper game speed experience. So
 - If you use CNC Online - disable CNC Online Hook - SMT comes with CNC Online integrated
 - In case of cnczh put [this file](https://github.com/crosire/d3d8to9/releases/download/v1.11.0/d3d8.dll) into your zero hour game folder. It should be created automatically but on some systems it fails to create it.
 - Otherwise contact me on the insider discord (best support) or alternatively here: https://discord.gg/3vEazayfaV
+- If you use windows 7 or older the tool probably won't work because XInput 1.4 is missing. You can try to add it manually by adding [this dll file](https://www.mediafire.com/file/cv1bw3a0mthnz2v/xinput1_4.dll/file) into your temp folder (C:\Users\YourUsername\AppData\Local\Temp) and the folder where there SageMetaTool executable resides. (Unknown if this can fix it)
 
 If SMT initializes correctly you should always see these two buttons in the top right corner when ingame:
 
