@@ -1,3 +1,7 @@
+## Version 0.56 - 08. March 2023
+
+- Experimental linux support for Red Alert 3
+
 ## Version 0.55 - 30. November 2022
 
 - Added mod launcher capability for Kane's wrath mods
