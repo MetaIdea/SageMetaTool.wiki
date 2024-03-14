@@ -11,8 +11,8 @@ end
 MyUnit = "test1"
 ExecuteAction("CREATE_NAMED_ON_TEAM_AT_WAYPOINT", MyUnit, "AmericaVehicleDozer", "teamplayer0", "Player_1_Start")
 print(GetObjectType(MyUnit))
-x,y,z = ObjectGetPosition(object)
-ObjectSetPosition(object,x,y,z+10)
+x,y,z = ObjectGetPosition(MyUnit)
+ObjectSetPosition(MyUnit,x,y,z+10)
 ```
 ## Spawn another extra supply depot next to each existing one on the map
 ```lua
