@@ -11,6 +11,7 @@
 - Fixed meta tool extra skirmish setup menu not appearing in BFME1 and CNC4
 - Fixed bug where FPS went back to below 60 on savegame reloads
 - Some other bug fixes and improvements
+- hotfix 1: Fixed launcher gui behaving weirdly on non 4k system resolutions
 
 ## Version 0.56 - 08. March 2023
 
