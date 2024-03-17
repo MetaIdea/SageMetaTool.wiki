@@ -1,3 +1,11 @@
+## Version 0.71 - 18. March 2024
+- RA3 Uprising now gets reliably detected - starting from game folder also works
+- Repaired mod launcher
+- Works now with unofficial bfme 2 rotwk patch and any other version and age of the ring
+- Further improved launcher
+- Warning message with patch link for unsupported BFME1 versions
+- Unlimited Zoom option gets enforced now even if campaign scripts try to change it
+
 ## Version 0.7 - 16. March 2024
 
 - Added full support for the new Command & Conquer Steam Ultimate Collection release for all modern C&C games from C&C Generals up to C&C 4
