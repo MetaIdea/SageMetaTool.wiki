@@ -56,6 +56,7 @@ Maybe, no guarantee yet ! A recommended game binary pack is available too. You j
 
 INSERT key - activates meta control ingame menu
 DELETE key - activates first person mode when a unit is selected or free camera mode 
+M key - Hide ingame buttons and skirmish setup extra menu
 
 ## Does the Launcher support start parameters ?
 
