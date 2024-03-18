@@ -2,8 +2,8 @@
 
 | GAME	                                                                   | Skirmish| Online | Network | Campaign | Challenge / Global Conquest / Ring War |
 | ------------------------------------------------------------------------ | :-----: | :----: | :-----: | :------: | :---------------------------------------: |
-| Command and Conquer Generals                                             | ✅    | ❎       | ✅      | ❎      |  -      | 
-| Command and Conquer Generals Zero Hour                                   | ✅    | ❎       | ✅      | ❎      |  ?      | 
+| Command and Conquer Generals                                             | ✅    | ✅       | ✅      | ❎      |  -      | 
+| Command and Conquer Generals Zero Hour                                   | ✅    | ✅       | ✅      | ❎      |  ?      | 
 | Command and Conquer 3 Tiberium Wars                                      | ✅    | ✅       | ✅      | ✅      |  -      | 
 | Command and Conquer 3 Kane's Wrath                                       | ✅    | ✅       | ✅      | ✅      |  ?      | 
 | Command and Conquer Red Alert 3                                          | ✅    | ✅       | ✅      | ✅      |  -      | 
