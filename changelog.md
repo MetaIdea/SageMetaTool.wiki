@@ -1,3 +1,7 @@
+## Version 0.74 - 21. March 2024
+- Added full support for the EA App/Origin CNC Ultimate Collection as well (CNC Generals up to CNC4)
+- Fixed localization detection when starting tool from game folder
+
 ## Version 0.71 - 18. March 2024
 - RA3 Uprising now gets reliably detected - starting from game folder also works
 - Repaired mod launcher
