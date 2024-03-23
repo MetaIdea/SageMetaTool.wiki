@@ -2,8 +2,8 @@
 
 | GAME	                                                                   | Skirmish| Online | Network | Campaign | Challenge / Global Conquest / Ring War |
 | ------------------------------------------------------------------------ | :-----: | :----: | :-----: | :------: | :---------------------------------------: |
-| Command and Conquer Generals                                             | ✅    | ✅       | ✅      | ❎      |  -      | 
-| Command and Conquer Generals Zero Hour                                   | ✅    | ✅       | ✅      | ❎      |  ?      | 
+| Command and Conquer Generals                                             | ✅    | ✅*1       | ✅*1      | ❎      |  -      | 
+| Command and Conquer Generals Zero Hour                                   | ✅    | ✅*1       | ✅*1      | ❎      |  ?      | 
 | Command and Conquer 3 Tiberium Wars                                      | ✅    | ✅       | ✅      | ✅      |  -      | 
 | Command and Conquer 3 Kane's Wrath                                       | ✅    | ✅       | ✅      | ✅      |  ?      | 
 | Command and Conquer Red Alert 3                                          | ✅    | ✅       | ✅      | ✅      |  -      | 
@@ -14,3 +14,4 @@
 | Lord of the Rings The Battle for Middle-earth 2 - Rise of the Witch-King | ✅    | ✅       | ✅      | ❎      |  ?      | 
 
 ❎ = Can also mean that it works but has bugs that prevent the usual flow of playing.
+*1 = Online and network technically work but gameplay is slower, fix is coming
