@@ -23,10 +23,10 @@ Then start the SageMetaTool shortcut and select the game.
 
 ## Troubleshooting:
 
-- If you use the Origin game versions you need in any case the smt compatibility patch (link inlcuded in the main download). Before doing that installing [bibbers ultimate launcher](https://bibber.eu/downloads/cnc-ultimate-collection-launchers/) or [medstars fixed launcher](https://github.com/Medstar117/CNC-Ultimate-Collection-Fixed-Launchers/releases/download/v1.01/Fixed_TUC_Launchers_v1.01.zip) can't be wrong and in case of zero hour it is necessary. But do it before applying the smt compat. patches.
+- Disable CNC Online Hook since it might conflict with SageMetaTool which already has CNC Online integrated
+- Disable Reshade. If you have the KW 4K Patch uncheck the reshade checkbox during install
 - It's worth trying to copy SageMetaTool to the game folder and start it from there. It will autodetect the game in this case.
 - Run SageMetaTool as administrator
-- Disable all ingame overlay like steam overlay, msi overlay etc.
 - Disable Anti Virus (in some cases might stop the hooking mechanism unfortunately)
 - In some cases the game runs fps uncapped with 120+ fps. In this cases limit the game to 60 fps in 
 your nvidia etc. options. This is important for proper game speed experience. Someone with this issue also had to set his refresh rate from 144hz to 60hz
@@ -34,7 +34,7 @@ your nvidia etc. options. This is important for proper game speed experience. So
 - Start the game with SageMetaTool several times. Sometimes windows caching interferes here trying multple times might fix it. Try at least 5 times.
 - If you use CNC Online - disable CNC Online Hook - SMT comes with CNC Online integrated
 - In case of cnczh put [this file](https://github.com/crosire/d3d8to9/releases/download/v1.11.0/d3d8.dll) into your zero hour game folder. It should be created automatically but on some systems it fails to create it.
-- Otherwise contact me on the insider discord (best support) or alternatively here: https://discord.gg/3vEazayfaV
+- Otherwise contact me on the insider discord (best support).
 - If you use windows 7 or older the tool probably won't work because XInput 1.4 is missing. You can try to add it manually by adding [this dll file](https://www.mediafire.com/file/cv1bw3a0mthnz2v/xinput1_4.dll/file) into your temp folder (C:\Users\YourUsername\AppData\Local\Temp) and the folder where there SageMetaTool executable resides. (Unknown if this can fix it)
 
 If SMT initializes correctly you should always see these two buttons in the top right corner when ingame:
